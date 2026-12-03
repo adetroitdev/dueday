@@ -114,7 +114,7 @@ export default function Landing() {
       </header>
 
       <main>
-        <section className="mx-auto max-w-6xl px-5 sm:px-8 pt-10 pb-24 sm:pt-16 grid lg:grid-cols-[1.1fr_1fr] gap-16 items-center">
+        <section className="mx-auto max-w-6xl px-5 sm:px-8 pt-10 pb-24 sm:pt-16 grid lg:grid-cols-[1.1fr_1fr] gap-16 items-center overflow-x-clip">
           <div>
             <h1 className="display text-[clamp(2.75rem,6.4vw,5rem)]">
               Finish the job. Get paid by Friday.
